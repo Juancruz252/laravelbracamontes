@@ -1,0 +1,255 @@
+/* ===== Arreglos de legibilidad en modo oscuro (AdminLTE) ===== */
+
+/* Fondo y color de texto base en el contenido */
+.dark-mode .content-wrapper,
+.dark-mode .content,
+.dark-mode .main-footer {
+  background-color: #0f1318;   /* gris muy oscuro */
+  color: #e7e7e7;              /* texto claro */
+}
+
+/* Títulos / headers dentro de cajas y páginas */
+.dark-mode .content-header h1,
+.dark-mode .card-title,
+.dark-mode .card-header {
+  color: #f0f0f0;
+}
+
+/* ---------- TABLAS (Bootstrap/AdminLTE + DataTables) ---------- */
+.dark-mode table.table {
+  color: #e7e7e7;              /* texto de celdas */
+}
+
+.dark-mode .table thead th {
+  color: #ffffff;              /* texto del encabezado */
+  border-color: #2a2f36;
+}
+
+/* Bordes de la tabla */
+.dark-mode .table td,
+.dark-mode .table th {
+  border-color: #2a2f36;
+}
+
+/* Rayado de filas (striped) y hover */
+.dark-mode .table-striped tbody tr:nth-of-type(odd) {
+  background-color: #161b22;   /* fila impar */
+}
+.dark-mode .table-striped tbody tr:nth-of-type(even) {
+  background-color: #12171d;   /* fila par */
+}
+.dark-mode .table-hover tbody tr:hover {
+  background-color: #1d2430;   /* hover visible */
+}
+
+/* Estado/Badges: asegurar contraste */
+.dark-mode .badge {
+  border: 1px solid rgba(255,255,255,.08);
+}
+.dark-mode .badge.badge-success,
+.dark-mode .badge.bg-success {
+  background-color: #20c997;   /* verde legible */
+  color: #0b1117;
+}
+
+/* Botones “PDF / Imprimir / Excel” (si quedan muy oscuros) */
+.dark-mode .btn {
+  border-color: rgba(255,255,255,.08);
+}
+.dark-mode .btn-outline-secondary,
+.dark-mode .btn-default,
+.dark-mode .buttons-print {
+  color: #e7e7e7;
+  background-color: #151a20;
+  border-color: #2a2f36;
+}
+.dark-mode .buttons-pdf {
+  background-color: #b02a37;
+  color: #fff;
+}
+.dark-mode .buttons-excel {
+  background-color: #198754;
+  color: #fff;
+}
+
+/* ---------- Controles de DataTables ---------- */
+.dark-mode .dataTables_wrapper .dataTables_filter input,
+.dark-mode .dataTables_wrapper .dataTables_length select,
+.dark-mode .dataTables_wrapper .dataTables_paginate .paginate_button {
+  background-color: #0f1318;
+  color: #e7e7e7;
+  border: 1px solid #2a2f36;
+}
+.dark-mode .dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dark-mode .dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+  background: #1d2430;
+  color: #fff !important;
+  border-color: #38404a;
+}
+
+/* Campos de formularios sueltos (selects, inputs, buscador global) */
+.dark-mode .form-control,
+.dark-mode .custom-select,
+.dark-mode .select2-selection {
+  background-color: #0f1318 !important;
+  color: #e7e7e7 !important;
+  border-color: #2a2f36 !important;
+}
+.dark-mode ::placeholder {
+  color: #a8b0ba;              /* placeholder legible */
+}
+
+/* Iconos de ordenamiento de DataTables (si se pierden) */
+.dark-mode table.dataTable thead .sorting:after,
+.dark-mode table.dataTable thead .sorting_asc:after,
+.dark-mode table.dataTable thead .sorting_desc:after {
+  color: #cfd6df;
+  opacity: .9;
+}
+
+/* ===== Hover y striping visibles en modo oscuro (Bootstrap + DataTables) ===== */
+
+/* Striping para DataTables (odd/even) y para .table-striped */
+.dark-mode table.dataTable tbody tr,
+.dark-mode .table-striped tbody tr {
+  background-color: #12171d; /* base */
+}
+.dark-mode table.dataTable.stripe tbody tr.odd,
+.dark-mode .table-striped tbody tr:nth-of-type(odd) {
+  background-color: #161b22; /* impar */
+}
+
+/* Hover claro y notorio (cubre Bootstrap y DataTables) */
+.dark-mode table.dataTable.hover tbody tr:hover,
+.dark-mode table.dataTable.display tbody tr:hover,
+.dark-mode .table-hover tbody tr:hover {
+  background-color: #243043 !important; /* más claro para que se note */
+  color: #ffffff;
+}
+
+/* Selección de fila (DataTables select) si lo usas */
+.dark-mode table.dataTable tbody tr.selected,
+.dark-mode table.dataTable tbody tr.selected:hover {
+  background-color: #2b394b !important;
+  color: #fff;
+}
+
+/* Bordes y texto para mejor contraste */
+.dark-mode .table td,
+.dark-mode .table th {
+  border-color: #2a2f36 !important;
+  color: #e7e7e7;
+}
+
+/* Paginar / filtro / length de DataTables en oscuro (por si no lo tenías) */
+.dark-mode .dataTables_wrapper .dataTables_filter input,
+.dark-mode .dataTables_wrapper .dataTables_length select,
+.dark-mode .dataTables_wrapper .dataTables_paginate .paginate_button {
+  background-color: #0f1318;
+  color: #e7e7e7;
+  border: 1px solid #2a2f36;
+}
+.dark-mode .dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dark-mode .dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+  background: #1d2430;
+  color: #fff !important;
+  border-color: #38404a;
+}
+
+/* ===== Encabezado de tabla custom ===== */
+
+/* Modo claro (por si usan la clase también en light) */
+.bg-gray-custom {
+  background-color: #f1f3f5;   /* gris claro amable */
+  color: #212529;
+}
+
+/* Modo oscuro: override */
+.dark-mode .bg-gray-custom {
+  background-color: #1b222c !important; /* gris oscuro */
+  color: #ffffff !important;
+}
+
+/* Si la clase se aplica al THEAD, aseguramos texto y bordes */
+.dark-mode thead.bg-gray-custom th {
+  color: #ffffff !important;
+  border-color: #2a2f36 !important;
+}
+
+/* Opcional: si usas .card-header.bg-gray-custom */
+.dark-mode .card-header.bg-gray-custom {
+  border-bottom-color: #2a2f36 !important;
+}
+
+/* ===== FIXES específicos para vistas con utilitarios de tema claro ===== */
+
+/* 1) Neutralizar fondos claros forzados */
+.dark-mode .bg-white,
+.dark-mode .bg-light,
+.dark-mode .table .bg-white,
+.dark-mode .table .bg-light {
+  background-color: #12171d !important;
+  color: #e7e7e7 !important;
+}
+
+/* 2) Neutralizar texto oscuro en dark mode */
+.dark-mode .text-dark,
+.dark-mode .text-secondary {
+  color: #e7e7e7 !important;
+  opacity: 0.95;
+}
+
+/* 3) Cards y contenedores */
+.dark-mode .card,
+.dark-mode .card-body {
+  background-color: #11161c !important;
+  color: #e7e7e7 !important;
+  border-color: #2a2f36 !important;
+}
+.dark-mode .card-header {
+  background-color: #121820 !important;
+  color: #f0f0f0 !important;
+  border-bottom-color: #2a2f36 !important;
+}
+
+/* 4) Striping y hover: forzar para ganar a tabla-vistas.css */
+.dark-mode .table-striped tbody tr:nth-of-type(odd) { background-color: #161b22 !important; }
+.dark-mode .table-striped tbody tr:nth-of-type(even){ background-color: #12171d !important; }
+.dark-mode .table-hover tbody tr:hover { background-color: #243043 !important; color: #fff !important; }
+
+/* 5) Celdas y bordes (refuerzo) */
+.dark-mode .table td, 
+.dark-mode .table th {
+  color: #e7e7e7 !important;
+  border-color: #2a2f36 !important;
+}
+
+/* 6) Badges (estado) */
+.dark-mode .badge { border: 1px solid rgba(255,255,255,.08) !important; }
+.dark-mode .badge.badge-success, .dark-mode .badge.bg-success { background-color: #20c997 !important; color: #0b1117 !important; }
+
+/* 7) Select2 y controles, por si vienen claros */
+.dark-mode .select2-selection {
+  background-color: #0f1318 !important;
+  color: #e7e7e7 !important;
+  border-color: #2a2f36 !important;
+}
+.dark-mode .select2-selection__rendered { color: #e7e7e7 !important; }
+
+/* 8) Checkbox visibles en oscuro (Bootstrap 4/5) */
+.dark-mode .form-check-input,
+.dark-mode input[type="checkbox"] {
+  background-color: #0f1318 !important;
+  border-color: #2a2f36 !important;
+}
+.dark-mode .form-check-input:checked,
+.dark-mode input[type="checkbox"]:checked {
+  background-color: #198754 !important;
+  border-color: #198754 !important;
+}
+
+.dark-mode .form-control[disabled],
+.dark-mode .form-control[readonly] {
+  background-color: #0d1117 !important;
+  color: #9aa4af !important;
+}

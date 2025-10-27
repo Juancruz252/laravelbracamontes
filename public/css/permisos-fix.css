@@ -1,0 +1,68 @@
+/* ====== FIX exclusivo para Permisos por Rol ====== */
+
+/* 1) Volver al modelo de tabla estándar (por si algún global rompe el flujo) */
+.permissions-table { 
+  table-layout: auto !important; 
+  border-collapse: collapse !important;
+}
+.permissions-table thead    { display: table-header-group !important; }
+.permissions-table tbody    { display: table-row-group !important; }
+.permissions-table tfoot    { display: table-footer-group !important; }
+.permissions-table tr       { display: table-row !important; }
+.permissions-table th,
+.permissions-table td       { display: table-cell !important; position: static !important; height: auto !important; }
+
+/* 2) Evitar sticky/alturas forzadas en el encabezado */
+.permissions-table thead th { 
+  position: static !important; 
+  white-space: nowrap; 
+  padding: .5rem .75rem; 
+}
+
+/* 3) Colores coherentes (claro/oscuro) */
+.permissions-table thead.bg-blue th,
+.permissions-table thead th {
+  background-color: #0d6efd; /* azul encabezado */
+  color: #fff;
+  border-color: #dee2e6;
+}
+body.dark-mode .permissions-table thead.bg-blue th,
+body.dark-mode .permissions-table thead th {
+  background-color: #0d6efd;
+  color: #fff;
+  border-color: #374151;
+}
+
+/* 4) Bordes y hover */
+.permissions-table tbody td,
+.permissions-table thead th { border-color: #dee2e6; }
+body.dark-mode .permissions-table tbody td,
+body.dark-mode .permissions-table thead th { border-color: #374151; }
+
+.permissions-table tbody tr:hover { background: #f1f5f9; }
+body.dark-mode .permissions-table tbody tr:hover { background: #1f2937; }
+
+/* 5) DataTables: filtro/paginación con buen contraste */
+.dataTables_wrapper .dataTables_filter input {
+  background: #fff; color: #111827; border: 1px solid #cbd5e1;
+}
+body.dark-mode .dataTables_wrapper .dataTables_filter input {
+  background-color: #111827; color: #e5e7eb; border: 1px solid #374151;
+}
+
+/* 6) Limitar el "display:flex" global SOLO a la barra de botones, no a cualquier .text-center */
+.dataTables_wrapper .row .dt-buttons { 
+  display: flex !important; 
+  justify-content: center; 
+  align-items: center; 
+}
+
+/* Revertir el flex agresivo sobre .text-center dentro del wrapper (evita layouts raros) */
+.dataTables_wrapper .row .text-center { 
+  display: block; 
+}
+
+/* Mantener tus estilos de botones (sin depender de nth-child si cambias el orden) */
+.dataTables_wrapper .dt-buttons .btn:nth-child(1) { background-color: #b22222 !important; }
+.dataTables_wrapper .dt-buttons .btn:nth-child(2) { background-color: #4d4d4d !important; }
+.dataTables_wrapper .dt-buttons .btn:nth-child(3) { background-color: #008000 !important; }

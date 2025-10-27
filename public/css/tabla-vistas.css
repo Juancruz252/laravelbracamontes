@@ -1,0 +1,336 @@
+/* ===== MODALES ===== */
+.modal-dialog-top {
+    margin: 1.5rem auto 0 auto;
+    top: 0;
+}
+
+.modal-content {
+    border-radius: 10px;
+    border: 1px solid #dfe6df;
+}
+
+.modal-header {
+    border-bottom: 1px solid #dee2e6;
+    background-color: #f2f2f2;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+.modal-footer {
+    border-top: 1px solid #dee2e6;
+    background-color: #f8f9fa;
+}
+
+/* ===== ENCABEZADOS ===== */
+.bg-gray-custom {
+    background-color: #008000 !important; /* Verde corporativo */
+    color: #ffffff !important;
+}
+
+/* Forzar el color verde institucional si se usa bg-blue de AdminLTE */
+table.dataTable thead.bg-blue,
+thead.bg-blue {
+    background-color: #008000 !important;
+    color: #ffffff !important;
+}
+
+/* ===== BOTONES GENERALES ===== */
+.btn-primary,
+.btn-primary:focus {
+    background-color: #008000 !important; /* Verde principal */
+    border: none !important;
+    color: #ffffff !important;
+}
+.btn-primary:hover {
+    background-color: #006400 !important;
+}
+
+.btn-secondary,
+.btn-secondary:focus {
+    background-color: #004d00 !important; /* Verde oscuro */
+    border: none !important;
+    color: #ffffff !important;
+}
+.btn-secondary:hover {
+    background-color: #006600 !important;
+}
+
+
+/* Botón eliminar (rojo elegante) */
+.btn-danger,
+.btn-danger:focus {
+    background-color: #b22222 !important;
+    border: none !important;
+    color: #ffffff !important;
+}
+.btn-danger:hover {
+    background-color: #8b0000 !important;
+}
+
+/* Botón activar / éxito */
+.btn-success,
+.btn-success:focus {
+    background-color: #008000 !important;
+    border: none !important;
+    color: #ffffff !important;
+}
+.btn-success:hover {
+    background-color: #006400 !important;
+}
+
+/* ===== TABLAS ===== */
+.dt-buttons {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 0.1rem !important; /* separación pequeña (~1.5 px) */
+}
+
+.dt-button {
+    margin: 0 !important; /* elimina márgenes globales de DataTables */
+}
+
+.dataTables_wrapper .dt-buttons {
+    float: none !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+}
+
+/* Encabezado de tabla */
+
+table.dataTable thead {
+    background-color: #343a40 !important; /* Cambiado de #008000 */
+    color: white !important;
+}
+table.dataTable tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table.dataTable tbody tr:hover {
+    background-color: #e8f5e9; /* Verde muy suave */
+}
+
+/* Botones de exportación (PDF, Excel, Imprimir) */
+div.dataTables_wrapper div.dt-buttons .btn {
+    margin: 0 !important;
+    padding: 6px 12px !important;
+    border-radius: 6px;
+}
+
+/* Centrado del contenedor de botones */
+div.dataTables_wrapper .row .text-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== BOTONES DE EXPORTACIÓN – COLORES CORRECTOS ===== */
+div.dataTables_wrapper div.dt-buttons .btn {
+    margin: 0 0rem !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+    color: #fff !important;
+    border: none !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+}
+
+/* Aplica colores según posición del botón */
+div.dataTables_wrapper div.dt-buttons button:nth-child(1) {
+    background-color: #b22222 !important; /* PDF */
+}
+div.dataTables_wrapper div.dt-buttons button:nth-child(1):hover {
+    background-color: #8b0000 !important;
+}
+
+div.dataTables_wrapper div.dt-buttons button:nth-child(2) {
+    background-color: #4d4d4d !important; /* Imprimir */
+}
+div.dataTables_wrapper div.dt-buttons button:nth-child(2):hover {
+    background-color: #2e2e2e !important;
+}
+
+div.dataTables_wrapper div.dt-buttons button:nth-child(3) {
+    background-color: #008000 !important; /* Excel */
+}
+div.dataTables_wrapper div.dt-buttons button:nth-child(3):hover {
+    background-color: #006400 !important;
+}
+
+
+/* ===== LINKS ===== */
+a {
+    color: #008000;
+    text-decoration: none;
+}
+a:hover {
+    color: #004d00;
+}
+
+/* ===== NAVBAR NEGRO ELEGANTE ===== */
+.navbar,
+.navbar-green {
+    background-color: #343a40 !important;  /* Cambiado de #1b1b1b */
+    color: #ffffff !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+    transition: color 0.3s ease;
+}
+.navbar .nav-link:hover {
+    color: #c5a100 !important; /* Dorado suave al pasar el cursor */
+}
+
+/* ===== BOTONES DE ACCIÓN CLAROS Y DEFINIDOS ===== */
+
+/* Quitar cualquier opacidad o filtro */
+.btn-sm, 
+.btn,
+.table .btn {
+    opacity: 1 !important;
+    filter: brightness(1) !important;
+}
+
+/* Botón ver (azul brillante) */
+.btn-info,
+.btn-info:focus {
+    background-color: #007bff !important;
+    border: none !important;
+    color: #fff !important;
+}
+.btn-info:hover {
+    background-color: #0056b3 !important;
+}
+
+
+
+/* Botón activar / inactivar */
+.btn-success,
+.btn-success:focus {
+    background-color: #07b007 !important;
+    border: none !important;
+    color: #fff !important;
+}
+.btn-success:hover {
+    background-color: #006400 !important;
+}
+.btn-secondary,
+.btn-secondary:focus {
+    background-color: #004d00 !important;
+    border: none !important;
+    color: #fff !important;
+}
+.btn-secondary:hover {
+    background-color: #006600 !important;
+}
+
+/* ===== SELECT2 ===== */
+/* ===== SELECT2 - Ajuste de la X (clear) ===== */
+.select2-container--default.select2-container--open .select2-selection--single {
+    padding-right: 35px !important; /* espacio para la X */
+}
+
+.select2-container--default .select2-selection--single .select2-selection__clear {
+    display: block !important;
+    width: 18px !important;
+    height: 18px !important;
+    font-size: 16px !important;
+    line-height: 18px !important;
+    right: 8px !important;
+    top: 50% !important;
+    transform: translateY(2px) !important; /* bajamos la X 2px */
+    color: #b22222 !important;
+    cursor: pointer;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__clear:hover {
+    color: #8b0000 !important;
+}
+
+
+.select2-container--default .select2-selection--single {
+    height: 35px !important;
+    font-size: 16px;
+    padding-right: 30px !important; /* espacio para la X */
+    border-radius: 8px;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 30px !important;
+    padding-left: 8px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__clear {
+    right: 8px !important;
+    top: 50% !important;
+    transform: translateY(-50%);
+}
+
+/* ===== BOTONES ===== */
+#btnActualizar,
+#btnCancelar {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+#btnActualizar {
+    background-color: #008000 !important; /* verde corporativo */
+    color: #fff !important;
+    border: none !important;
+}
+#btnActualizar:hover {
+    background-color: #006400 !important;
+}
+
+#btnCancelar {
+    background-color: #004d00 !important; /* verde oscuro */
+    color: #fff !important;
+    border: none !important;
+}
+#btnCancelar:hover {
+    background-color: #006600 !important;
+}
+
+/* ===== TABLA DE PERMISOS ===== */
+#tbl_permisos {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tbl_permisos th {
+    background-color: #343a40 !important; /* encabezado oscuro */
+    color: #ffffff !important;
+    text-align: left;
+    padding: 8px;
+}
+
+#tbl_permisos td {
+    padding: 8px;
+    vertical-align: middle;
+}
+
+#tbl_permisos tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#tbl_permisos tbody tr:hover {
+    background-color: #e8f5e9; /* verde muy suave */
+}
+
+/* Badges de estado */
+#tbl_permisos .badge {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.badge-success {
+    background-color: #008000 !important;
+    color: #fff !important;
+}
+
+.badge-danger {
+    background-color: #b22222 !important;
+    color: #fff !important;
+}

@@ -1,0 +1,53 @@
+/* Contenido de css/styles.css */
+
+/* Estilos generales */
+@import url('https://cdn.datatables.net/1.10.25/css/dataTables.bootstrap4.min.css');
+
+/* Estilos personalizados */
+.table-3d {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.table-3d th,
+.table-3d td {
+    padding: 4px;
+}
+
+.table-3d th {
+    background-color: #5DADE2;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    color: black;
+    text-align: center;
+    font-size: 14px;
+}
+
+.table-3d tr:last-child td {
+    border-bottom: none;
+}
+
+table.table td {
+    font-size: 12px;
+    text-align: center;
+}
+
+.usuario-icono {
+    background-color: #ddd; /* Color de fondo gris */
+    border-radius: 50%; /* Hace el fondo circular */
+    padding: 10px; /* Espaciado alrededor del icono */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px; /* Tamaño del círculo */
+    height: 40px;
+}
+.usuario-icono i {
+    color: #333; /* Color del icono */
+    font-size: 18px; /* Tamaño del icono */
+}
+
+
